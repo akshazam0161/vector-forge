@@ -1,0 +1,27 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# C++ / CMake build artifacts
+build/
+*.so
+*.dylib
+*.o
+*.a
+compile_commands.json
+
+# Datasets, embeddings, and saved indexes
+data/
+*.fvecs
+*.ivecs
+*.bvecs
+*.hdf5
+*.npy
+*.idx
+*.bin
+
+# Editor / OS
+.vscode/
+.DS_Store
